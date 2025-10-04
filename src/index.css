@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body { @apply bg-white text-gray-800 antialiased; }
+  a { @apply text-emerald-700 hover:text-emerald-800; }
+  h1, h2, h3, h4 { @apply tracking-tight; }
+}
+
+@layer components {
+  .container-safe { @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8; }
+  .btn-primary { @apply inline-flex items-center gap-2 bg-emerald-600 text-white px-4 py-2 rounded-md hover:bg-emerald-700; }
+  .card { @apply border rounded-lg overflow-hidden bg-white shadow-sm hover:shadow-md transition; }
+}
